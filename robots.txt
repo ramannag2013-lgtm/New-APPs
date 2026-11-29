@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ramannag2013-lgtm.github.io/New-APPs/sitemap.xml
